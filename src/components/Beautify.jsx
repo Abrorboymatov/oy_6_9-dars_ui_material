@@ -1,5 +1,5 @@
 import { Card, Button, Typography, Box, Stack } from '@mui/material';
-import shapka from '../assets/shapka.png'
+import shapka from '../assets/Shapka.png'
 
 
 export default function () {
